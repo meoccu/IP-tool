@@ -1,0 +1,47 @@
+Source-Available / No-Deployment License (All Rights Reserved)
+源码公开协议（保留所有权利 · 除作者外禁止部署）
+
+Copyright (c) 2026 砂糖橘猫 (https://www.qwq.cool · info@limecn.com)
+Official Site: https://www.ipv6.dog
+Repository: https://github.com/meoccu/IP-tool
+
+===============================================================================
+中文条款
+===============================================================================
+
+本项目源代码仅出于技术公开、透明审计与个人学习目的向公众展示，作者保留全部版权及其他一切权利（All Rights Reserved）。
+
+1. 允许的行为：
+   - 允许查看、阅读、浏览与下载本仓库源代码，用于个人技术学习、研究及核验本站风控评分规则的公开透明性。
+
+2. 明确禁止的行为（未经作者书面授权）：
+   - 禁止部署与运行：除作者本人（砂糖橘猫）外，严禁任何个人、团队、机构或第三方将本项目（包括完整代码、部分模块或任何修改/衍生版本）部署、托管、镜像或上线运行于任何平台、服务器、Cloudflare Workers、容器或网络环境（无论是否收费、无论公开或私有访问）。
+   - 禁止商业用途：严禁将本项目用于任何商业目的、付费服务或广告变现。
+   - 禁止再分发：严禁重新打包、去除作者署名后二次发布或以其他项目名义重新上架。
+
+3. 授权联系：
+   - 如需部署许可或任何超出本协议范围的授权，请提前通过邮箱 info@limecn.com 联系作者获取书面同意。
+
+===============================================================================
+English Terms
+===============================================================================
+
+This repository is made publicly visible solely for code inspection, transparency
+verification, and personal study. All rights are reserved by the author.
+
+1. Permitted Use:
+   - You may view, read, and download the source code solely for personal learning,
+     educational review, and auditing the transparency of the scoring logic.
+
+2. Prohibited Use (without prior written permission from the author):
+   - No Deployment: Except for the original author (砂糖橘猫), NO individual,
+     organization, or third party may deploy, host, mirror, or operate this
+     software (in whole, in part, or in modified/derivative form) on any server,
+     cloud platform, Cloudflare Workers, or network environment — whether
+     commercial or non-commercial, public or private.
+   - No Commercial Use: Any commercial exploitation is strictly prohibited.
+   - No Redistribution: You may not redistribute, repackage, or republish this
+     code or derivative works under another name.
+
+3. Contact for Licensing:
+   - To request written permission, contact: info@limecn.com

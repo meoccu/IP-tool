@@ -1,0 +1,7 @@
+# 本地开发用可选密钥，复制为 .dev.vars 后填写。全部可留空，对应数据源会自动跳过。
+IPINFO_TOKEN=
+IPAPIIS_KEY=
+ABUSEIPDB_KEY=
+CF_API_TOKEN=
+GLOBALPING_TOKEN=
+TURNSTILE_SECRET=

@@ -1,0 +1,64 @@
+﻿<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>IPv6.dog — IP 归属地、纯净度与网络诊断</title>
+  <meta name="description" content="高精度 IP 归属地对比、风控值评估、原生与住宅属性识别、BGP 拓扑、多地探测、隐私泄露检测与服务器监控。" />
+  <link rel="stylesheet" href="/vendor/leaflet.css" />
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar" id="sidebar" aria-label="主导航">
+      <div class="sidebar-header">
+        <a href="#/ip" class="brand" data-route="ip">
+          <span class="brand-mark" id="brand-icon"></span>
+          <span class="brand-name">IPv6.dog</span>
+        </a>
+        <button class="icon-btn mobile-only" id="btn-close-sidebar" type="button" aria-label="关闭导航"></button>
+      </div>
+      <nav class="sidebar-nav" id="sidebar-nav"></nav>
+      <div class="sidebar-footer">
+        <div class="visitor-chip" id="sidebar-visitor">
+          <div class="visitor-label">当前连接</div>
+          <div class="visitor-ip mono" id="sidebar-ip">检测中…</div>
+        </div>
+      </div>
+    </aside>
+
+    <div class="sidebar-scrim" id="sidebar-scrim"></div>
+
+    <div class="workspace">
+      <header class="topbar">
+        <div class="topbar-left">
+          <button class="icon-btn mobile-only" id="btn-open-sidebar" type="button" aria-label="打开导航"></button>
+          <form class="global-search" id="global-search-form" autocomplete="off">
+            <span class="search-icon" id="search-icon"></span>
+            <input
+              id="global-search-input"
+              type="text"
+              placeholder="输入 IPv4 / IPv6、域名、AS16509 或 CIDR，回车查询"
+              spellcheck="false"
+            />
+            <button type="submit" class="btn btn-primary btn-sm">查询</button>
+          </form>
+        </div>
+        <div class="topbar-right">
+          <button class="btn btn-ghost btn-sm" id="btn-my-ip" type="button">本机 IP</button>
+          <button class="btn btn-ghost btn-sm mono" id="btn-lang" type="button" aria-label="切换语言">EN</button>
+          <a class="icon-btn" id="btn-github" href="https://github.com/meoccu/IP-tool" target="_blank" rel="noopener noreferrer" aria-label="GitHub" title="GitHub"></a>
+          <button class="icon-btn" id="btn-theme" type="button" aria-label="切换外观"></button>
+        </div>
+      </header>
+
+      <main class="content" id="app-main" tabindex="-1"></main>
+    </div>
+  </div>
+
+  <div class="toast-host" id="toast-host" aria-live="polite"></div>
+
+  <script src="/vendor/leaflet.js"></script>
+  <script type="module" src="/js/app.js"></script>
+</body>
+</html>

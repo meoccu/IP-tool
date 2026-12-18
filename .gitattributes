@@ -1,0 +1,4 @@
+# 排除第三方前端库与自动生成类型文件，保证 GitHub Languages 统计准确反映项目源码
+public/vendor/* linguist-vendored
+public/vendor/** linguist-vendored
+worker-configuration.d.ts linguist-generated=true
